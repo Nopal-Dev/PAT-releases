@@ -1,0 +1,22 @@
+# Crea un Release cada vez que PAT publica una versión nueva en este repo.
+name: Release
+on:
+  push:
+    branches: [main]
+    paths: [latest.json, .github/workflows/release.yml]
+permissions:
+  contents: write
+concurrency:
+  group: release
+jobs:
+  crear:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          version=$(jq -r .version latest.json)
+          if gh release view "v$version" >/dev/null 2>&1; then echo "v$version ya existe"; exit 0; fi
+          gh release create "v$version" "PAT_${version}_x64-setup.exe" --target "$GITHUB_SHA" --title "PAT $version" --latest \
+            --notes "Descarga **PAT_${version}_x64-setup.exe** y ábrelo. Si ya tienes PAT, usa **Ajustes > General > Buscar actualizaciones**."

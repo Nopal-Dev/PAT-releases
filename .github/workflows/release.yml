@@ -3,7 +3,7 @@ name: Release
 on:
   push:
     branches: [main]
-    paths: [latest.json, .github/workflows/release.yml]
+    paths: [latest.json, latest-mac.json]
 permissions:
   contents: write
 concurrency:
@@ -16,7 +16,16 @@ jobs:
       - env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          version=$(jq -r .version latest.json)
-          if gh release view "v$version" >/dev/null 2>&1; then echo "v$version ya existe"; exit 0; fi
-          gh release create "v$version" "PAT_${version}_x64-setup.exe" --target "$GITHUB_SHA" --title "PAT $version" --latest \
-            --notes "Descarga **PAT_${version}_x64-setup.exe** y ábrelo. Si ya tienes PAT, usa **Ajustes > General > Buscar actualizaciones**."
+          publicar() { # <índice> <archivo>
+            [ -f "$1" ] || return 0
+            version=$(jq -r .version "$1")
+            archivo=$(printf "$2" "$version")
+            [ -f "$archivo" ] || return 0
+            if ! gh release view "v$version" >/dev/null 2>&1; then
+              gh release create "v$version" --target "$GITHUB_SHA" --title "PAT $version" --latest \
+                --notes "Descarga el **.exe** para Windows o el **.dmg** para Mac con Apple Silicon. Si ya tienes PAT, usa **Ajustes > General > Buscar actualizaciones**."
+            fi
+            gh release view "v$version" --json assets -q '.assets[].name' | grep -qx "$archivo" || gh release upload "v$version" "$archivo"
+          }
+          publicar latest.json "PAT_%s_x64-setup.exe"
+          publicar latest-mac.json "PAT_%s_aarch64.dmg"

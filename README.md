@@ -4,7 +4,7 @@ Personal Assistant Technology: un asistente personal de escritorio que funciona 
 
 ## Windows
 
-**[Descargar PAT 0.7.0](https://raw.githubusercontent.com/Nopal-Dev/PAT-releases/main/PAT_0.7.0_x64-setup.exe)**
+**[Descargar PAT 0.8.0](https://raw.githubusercontent.com/Nopal-Dev/PAT-releases/main/PAT_0.8.0_x64-setup.exe)**
 
 Si Windows dice que protegió tu PC, elige **Más información** y luego **Ejecutar de todas formas**. Sale porque el instalador no tiene un certificado de pago.
 

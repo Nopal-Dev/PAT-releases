@@ -8,6 +8,12 @@ Personal Assistant Technology: un asistente personal de escritorio que funciona 
 
 Si Windows dice que protegió tu PC, elige **Más información** y luego **Ejecutar de todas formas**. Sale porque el instalador no tiene un certificado de pago.
 
+## Mac con Apple Silicon (M1 o posterior)
+
+**[Descargar PAT 0.7.0](https://raw.githubusercontent.com/Nopal-Dev/PAT-releases/main/PAT_0.7.0_aarch64.dmg)**
+
+Arrastra PAT a Aplicaciones y ábrelo. macOS dirá que no puede comprobarlo: ve a **Configuración del Sistema > Privacidad y seguridad** y elige **Abrir de todos modos**.
+
 ## Empezar
 
 Abre PAT y conecta una IA: Claude u otro servicio con tu API key, o un modelo local con Ollama. Si ya lo tienes, usa **Ajustes > General > Buscar actualizaciones**.

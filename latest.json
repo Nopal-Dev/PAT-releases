@@ -1,10 +1,10 @@
 {
-  "version": "0.3.3",
-  "pub_date": "2026-12-23T19:27:58.094Z",
+  "version": "0.3.4",
+  "pub_date": "2026-12-23T19:37:50.658Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRQ2pFTUhxc1VVR3dGUW9VSjlxQVQ2WUVrTUpWdDNiY0pNbGpKUDZ5Q1MxRTJiRHUwaVMwMk9odVdidTV1Y0Zzb0V3TzdmQ25pOTBmdVhKNFZ3SUl5WWNiUVYwdUFWZHdZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDU0MDY4CWZpbGU6UEFUXzAuMy4zX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjMuMwplNitOQmNFWnB3eGdWeXBQeEFBbmxrQzBNSVBFb2dibTRHR2NFWkUyUEtXdmhUbkxoaWQvNmYyWDJSdFJtL0Uxcmc2ZWlFdk1qWE9CN2dzaUR6NUZCQT09Cg==",
-      "url": "https://raw.githubusercontent.com/Nopal-Dev/PAT-releases/main/PAT_0.3.3_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRQ2pFTUhxc1VVRzFZaXNXT1J3WGtydUFHUlFBOFFydTNvQ1ZRRmYvQ0lmTTNBZ1dJNStDWXlsUW15dmNFK0p4YllJUDRRM3V6VmpLc1lyUElhWmwwODJnYXc4ek5KUXc4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDU0NjY2CWZpbGU6UEFUXzAuMy40X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjMuNApPbU8xZTlDSVY1REVVQWVlRnJjTXBMS1RtOFdxNm1qb015U21lUUV1b3NKaFkxSGM4UjcxMmNCblkra281WFhsRTN2STdVbnV0bVdNQTFXVzN3UC9Bdz09Cg==",
+      "url": "https://raw.githubusercontent.com/Nopal-Dev/PAT-releases/main/PAT_0.3.4_x64-setup.exe"
     }
   }
 }

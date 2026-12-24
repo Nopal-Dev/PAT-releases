@@ -1,10 +1,10 @@
 {
-  "version": "0.10.0",
-  "pub_date": "2026-12-24T15:43:50.097Z",
+  "version": "0.10.1",
+  "pub_date": "2026-12-24T16:41:44.490Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRQ2pFTUhxc1VVR3k2VWVWNE5XUHIzcWJBRDJnVEFxZG80a0l4YzBPUnlMY1c3bVVQNWdOM0pDWXRWeXcvRDZ2M05tb0lkbzdUazRtOUZVQ1dCZE9OK3RXbCtBYVVWTXdJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTI3MDA0CWZpbGU6UEFULmFwcC50YXIuZ3oJdmVyc2lvbjowLjEwLjAKZ2FEZGVYT0R4RGt3aXpwZzFnSitRWEpNdEQxYVYyWHRrNjV3ZThDUExoZThldnhXdkFxSnRzOHNMV04vYnRpcm5jejRMbnh0TmI0QUtKTUtwbWdPQlE9PQo=",
-      "url": "https://raw.githubusercontent.com/Nopal-Dev/PAT-releases/main/PAT_0.10.0_mac.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRQ2pFTUhxc1VVRzZtUkx4ZnA0QW5tTlg3aklPR2Q0bS9rbFRJSTZ5Tng2VWgwTnpDL0p5ejB2d3ZyWkNCNHZPWFo0b3FPakVqR3NpUXU2b1dEYUZuSXR1eW5yTVlQSndZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTMwNDg1CWZpbGU6UEFULmFwcC50YXIuZ3oJdmVyc2lvbjowLjEwLjEKM3ZhL0xYZlBzaW5qTW1lc0pNZnZ1ZlpYOG92aldxaHhvaVpyMUhIK01zYzAwWnlmOEZaajdYUm52L2VLcnkvQkc1eU0zQWFnR1NiZVBsaXMvb05JRGc9PQo=",
+      "url": "https://raw.githubusercontent.com/Nopal-Dev/PAT-releases/main/PAT_0.10.1_mac.app.tar.gz"
     }
   }
 }

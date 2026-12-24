@@ -3,7 +3,7 @@ name: Release
 on:
   push:
     branches: [main]
-    paths: [latest.json, latest-mac.json]
+    paths: [latest.json, latest-mac.json, latest-android.json]
 permissions:
   contents: write
 concurrency:
@@ -23,9 +23,10 @@ jobs:
             [ -f "$archivo" ] || return 0
             if ! gh release view "v$version" >/dev/null 2>&1; then
               gh release create "v$version" --target "$GITHUB_SHA" --title "PAT $version" --latest \
-                --notes "Descarga el **.exe** para Windows o el **.dmg** para Mac con Apple Silicon. Si ya tienes PAT, usa **Ajustes > General > Buscar actualizaciones**."
+                --notes "Descarga el **.exe** para Windows o el **.dmg** para Mac con Apple Silicon. El **.apk** es la app de Android para manejar el PAT de tu PC. Si ya tienes PAT, usa **Ajustes > General > Buscar actualizaciones**."
             fi
             gh release view "v$version" --json assets -q '.assets[].name' | grep -qx "$archivo" || gh release upload "v$version" "$archivo"
           }
           publicar latest.json "PAT_%s_x64-setup.exe"
           publicar latest-mac.json "PAT_%s_aarch64.dmg"
+          publicar latest-android.json "PAT_%s_android.apk"

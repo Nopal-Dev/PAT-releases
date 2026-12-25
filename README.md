@@ -10,7 +10,7 @@ Si Windows dice que protegió tu PC, elige **Más información** y luego **Ejecu
 
 ## Mac con Apple Silicon (M1 o posterior)
 
-**[Descargar PAT 0.15.0](https://raw.githubusercontent.com/Nopal-Dev/PAT-releases/main/PAT_0.15.0_aarch64.dmg)**
+**[Descargar PAT 0.16.0](https://raw.githubusercontent.com/Nopal-Dev/PAT-releases/main/PAT_0.16.0_aarch64.dmg)**
 
 Arrastra PAT a Aplicaciones y ábrelo. macOS dirá que no puede comprobarlo: ve a **Configuración del Sistema > Privacidad y seguridad** y elige **Abrir de todos modos**.
 
